@@ -3,45 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">   
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <title>X-TIGERWORLD™</title>
     <style>
-     img{
-     width: 68px; 
-     height: 68px; 
-     margin: 4px ;
-     border-radius: 200px;
-     }
-     a{
-     text-decoration: none; 
-     margin-right: 10px;
-     color: black; 
-     border-radius: 200px;
-     } 
-     .Notebook{ 
-      width: 300px;
-      height: 400px; 
-     }
-     .Tiger{
-       width: 400px;
-      height: 400px;  
-     }
-    </style> 
+        img{
+            width: 100%;
+            height: 50%;
+        }
+
+        nav{
+        font-family: "itc-benguiat", Georgia, serif;  
+        }
+
+        section{
+          font-family: "itc-benguiat", Georgia, serif;
+          gap: 16px;  
+        }
+
+        eyebrow {
+  display: block;            
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;    
+  margin-bottom: 12px;      
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 28px;       
+  line-height: 1.1;
+}
+
+p {
+  margin: 0;
+  line-height: 1.6;          
+  max-width: 55ch;           
+}
+
+.box555{ 
+    border: 15px solid gold;
+    padding: 2%;
+    margin: 20px auto;
+    background-color: orangered;
+    width: 100%;
+    border-radius: 20px;
+}
+
+textarea{ 
+    width: 100%;
+    height: 150px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+input{
+    padding: 1%;
+    width:  100%;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.section {
+  padding: 24px 16px;
+  text-align: center;
+  display: flex;
+}
+
+.section__title {
+  font-size: 1.5rem;
+}
+ 
+
+@media (min-width: 768px) {
+  .section {
+    padding: 64px 32px;
+    text-align: left;
+    display: flex;
+  }
+
+  .section__title {
+    font-size: 2.5rem;
+  }
+
+
+}
+
+button{ 
+    border-radius: 20px;
+    border: 0;
+    width: 100px;
+    height: 50px;
+    background-color: orangered;
+    color: aliceblue;
+    font-size: 1.1rem;
+}
+
+ body{
+  background-image: url("https://images.unsplash.com/photo-1604147706283-d7119b5b822c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+ }
+    </style>
 </head>
 <body>
- <nav class="navbar border-bottom "> 
-  <div class="brand">
-   <img src="https://pbs.twimg.com/media/G4mg-7vaYAA6_Yw.jpg" alt="">
-   
-  </div> 
-   <section>
-    <a href="">About us</a> <a href="">Members</a> <a href="">Draw up</a> <a class="btn btn-dark rounded-5  " href="">Get started</a>
-   </section>
- </nav> 
- <nav>
-  <H1>HUMAN LEGENDS & GAMEPLAY</H1>
-  <P>Shape your legend, however you like.</P>  
-  <img class="Notebook" src="https://bookclubs.scholastic.ca/dw/image/v2/AAXY_PRD/on/demandware.static/-/Sites-master-catalog-cec-ca/default/dw6c93f80a/products/9781546176183.jpg?sw=960&sh=960&sm=fit&sfrm=jpg" alt="">
-  <img class="Tiger" src="https://kumpel-leo.de/cdn/shop/files/123000014842-disney-disneyland-paris-baby-tiger-rajah-aus-aladdin-kuscheltier-kumpel-leo-disney-gebraucht-380664.jpg?v=1747985975&width=1100" alt="">
+   <nav class="navbar navbar-expand-lg bg-warning" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">X-TIGERWORLD</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="#">THE CREATOR</a>
+        <a class="nav-link disabled" aria-disabled="true">MORE IN THE WORKS</a> 
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+  <section class="hero-section">
+    <img src="https://media.istockphoto.com/id/163687250/vector/traditional-vintage-tiger-mascot-design.jpg?s=612x612&w=0&k=20&c=b_Kym_50E72jSscQSzIPZt8MaIfenvZG4nLhYllhPV0=" alt="River City Tigers Vintage Mascot">
+    
+    <div class="about">
+      <span class="eyebrow">About:</span>
+      <h1>Daniel Nkeonye</h1>
+      <p>Hey guys, it’s Daniel Nkeonye! Welcome to my website. Here’s a quick intro about me:</p>
+      <ul>
+        <li><strong>Who I am:</strong> I’m a 9-year-old Igbo boy from Delta State, Nigeria (turning 10 on December 29, 2026!). I’m also a Pentecostal Christian and attend Amazing Grace Tabernacle (RCCG - Redeemed Christian Church of God).</li>
+        <li><strong>What I do:</strong> I’m a young software and web developer. I'm focousing on front-end coding, and I'm learning back-end soon to become a full-stack developer. I'm currently building X-TIGERWORLD™.com—the site you’re on right now—so make sure to bookmark it for new content and updates!</li>
+        <li><strong>Get in touch:</strong> Want to ask a question or request a website update? Reach out to me on WhatsApp!</li>
+         <a href="https://api.whatsapp.com/send?1=pt_BR&phone=55045991134020d013f8bb_f3c4baf1.png">happy to chat me on WhatsApp</a>these are the colors that repesent me 
+      </ul>
+      <p>Thanks for stopping by, and I'll see you soon! xxxxxxxx (kisses—and yes, this site is Christian-friendly!)</p>
+    
+       <div class="box555">If you cannot contact me on WhatsApp then
+  <h1>contact me here!!!</h1>
+  <input type="text">  
+   <input type="email">
+   <textarea name="" id=""></textarea>
+   <button type="submit">message me</button>
+ </div>
+    </div>
+  </section>
+
 </body>
 </html>
